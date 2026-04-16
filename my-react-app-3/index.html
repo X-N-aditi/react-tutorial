@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>my-react-app-3</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+    <!-- <script>
+      class Car {
+        constructor(name) {
+          this.name = name;
+        }
+        showName() {
+          return this.name;
+        }
+      }
+      const myCar = new Car("ford");
+      document.write(myCar.showName());
+    </script> -->
+
+
+
+    <script>
+      class Car {
+        constructor(name) {
+          this.name = name;
+        }
+        showDetail() {
+          return this.name;
+        }
+      }
+      class BMW extends Car {
+        constructor(name, price) {
+          super(name);
+          this.price = price;
+        }
+        showDetail() {
+          return this.name + " : " + this.price;
+        }
+      }
+      const BMW1 = new BMW("BMW-M5", 70000000);
+      document.write(BMW1.showDetail()); 
+    </script>
+  </body>
+</html>

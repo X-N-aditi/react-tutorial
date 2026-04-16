@@ -1,0 +1,107 @@
+React
+------------
+React is a JavaScript library for building user interface
+React use component based architecture for developing user interface
+React creates single page UI
+
+React create a Virtual DOM in memory, instead of manipulating browser's DOM directly, where it does
+all necesaary chnages before updating browser's DOM
+
+React only change that , that needed to be changed
+
+checking node version 
+node -v
+
+create react folder 
+npm install vite@latest my-react-app -- --template react
+
+
+React rendr HTML in many ways
+1. by createRoot
+2. by index.HTML
+
+React render HTML to web page by a container, a function called createRoot()
+
+
+React ES6
+---------------------
+React ECMAScript6
+
+
+React uses ES6, and so should be familiar with some of the new features:
+
+Classes
+Arrow Functions
+Variables (let, const, var)
+Array Methods like .map()
+Destructuring
+Modules
+Ternary Operator
+Spread Operator    [...rest]
+
+
+JSX
+----------
+stands for javascript xml
+JSX allows us to write HTML in React.
+JSX allows us to write HTML elements in JavaScript and place them in the DOM without any createElement()  and/or appendChild() methods.
+
+JSX converts HTML tags into react elements
+
+
+// Attribute
+class attribute is much used attribute in HTML , since it is written in JSX file and it "class" is a 
+keyword in javascript , so we can not use "class" in place of "class" we use "className"
+
+// JSX if statement
+react support 'if' statement , but not inside JSX, becuase we can not use "if" statement 
+inside jsx , we use outside of jsx or we can also use ternary expression
+
+
+// react component
+component are reusable and independent bits of code , they are similar to java-script function
+component are two type----
+1. class component
+2. function component
+
+// props
+argument can be passed as a props into a component , which means property
+handle componenet property  we are also use 'props' 
+
+
+// class component
+when creating a class component , component name must start with upper case letter
+and it must be include 'extend React.Component'   (inherited from react class)
+and must include 'render' to return HTML
+
+
+// state
+react class have built-in state object, in state object we store property values belongs 
+to that component
+
+// Changing the state Object
+To change a value in the state object, use the this.setState() method.
+
+
+// life-cycle of component
+Each component has it's own lifecycle  and it can be monitor and manipulate in 3 ways
+1. Mounting
+2. Updating
+3. Unmounting
+
+
+// Mounting
+mounting means putting element into DOM
+React has four built-in methods that get called, in this order
+1. constructor
+2. getDerivedStateFromProps
+3. render
+4. componentDidMount
+
+
+render is compulsory , others are optional
+
+
+
+
+
