@@ -102,6 +102,103 @@ React has four built-in methods that get called, in this order
 render is compulsory , others are optional
 
 
+// updating
+when lifecycle of a component is updated
+a component changes whenever their state or props are changes
+react has 5 built-in method for updating
+1. getDerivedStateFromProps()
+2. shouldComponentUpdate()
+3. render()
+4. getSnapshotBeforeUpdate()
+5. componentDidUpdate() 
 
+Also at updates the getDerivedStateFromProps method is called.
+ This is the first method that is called when a component gets updated.
+
+
+// props
+props are arguments that are being passed into react component
+
+// react portal
+React Portals provide a way to render HTML outside the parent component's DOM hierarchy.
+
+// react suspense
+react suspense let us display an alternative HTML while waiting for code or data to load
+
+The most common use cases are:
+
+Data fetching with suspense-enabled frameworks
+Loading components dynamically with React.lazy()
+
+suspense not officially work with client -side react , it works well with srver side like next.js
+frameworks
+
+
+
+
+
+// React Router
+it provide routing capability for react application
+routing means handling navigatin between different pages
+react router is a standard routing library for react application----
+    1. create multiple pages in your single page application
+    2. Handle URL parameters and query strings
+    3. Manage browser history and navigation
+    4. create nested routes and layouts
+
+
+
+// Basic Routing                 15
+React Router uses three main components for basic routing:
+
+Link: Creates navigation links that update the URL
+Routes: A container for all your route definitions
+Route: Defines a mapping between a URL path and a component
+
+
+// React hooks
+hooks allow functions to have access to state and other raect feature without using Classes
+they provide a more direct API to react concept like props, state, context, ref and lifecycle
+
+// hooks rule
+1. hooks can only be called inside react function component
+2. hooks can only called at the top level of a component
+3. hooks can not be conditional
+
+// useState hooks
+it is used to keep track state in a function component
+state generally refers to data and property, that need to be tracking
+
+// useState hook ---- it is used to iniialize state in our function component
+useState accepts an initial state and returns two values:
+1. The current state.
+2. A function that updates the state.
+
+
+// What Can State Hold?
+The useState Hook can be used to keep track of strings, numbers, booleans, arrays, objects, and any combination of these!
+
+We could create multiple state Hooks to track individual values.
+
+
+
+// react "useEffect" hook
+useEffect is allow to perform side effects in your components
+side effect like updating Dom, timers and fetching data
+
+useEffect accept two arguments.  the second argument is optional
+useEffect(<function>, <dependency>)
+
+
+// React Context
+React Context is a way to manage state globally.
+
+It can be used together with the useState Hook to share state between deeply nested components more easily
+than with useState alone.
+
+// The useMemo and useCallback Hooks are similar:
+
+1. useMemo returns a memoized value.
+2. useCallback returns a memoized function.
 
 
